@@ -1,0 +1,481 @@
+Feature\Sample,stability_ratio
+TAX__s__Alistipes_indistinctus,1.0
+TAX__s__Lawsonibacter_asaccharolyticus,1.0
+TAX__s__Odoribacter_splanchnicus,1.0
+TAX__s__Akkermansia_muciniphila,0.8
+TAX__s__Clostridium_clostridioforme,0.8
+FUNC__PWY-6478: GDP-D-glycero-&alpha;-D-manno-heptose biosynthesis,0.8
+TAX__s__Sutterella_parvirubra,0.8
+TAX__s__Bacteroides_eggerthii,0.6
+TAX__s__Roseburia_faecis,0.6
+TAX__s__Bacteroides_xylanisolvens,0.6
+TAX__s__Coprobacter_fastidiosus,0.6
+TAX__s__Proteobacteria_bacterium_CAG_139,0.6
+TAX__s__Alistipes_putredinis,0.6
+TAX__s__Bacteroides_finegoldii,0.6
+TAX__s__Fusicatenibacter_saccharivorans,0.6
+TAX__s__Blautia_obeum,0.6
+TAX__s__Oscillibacter_sp_CAG_241,0.6
+TAX__s__Dorea_formicigenerans,0.6
+TAX__s__Bacteroides_massiliensis,0.6
+FUNC__PWY-7210: pyrimidine deoxyribonucleotides biosynthesis from CTP,0.4
+FUNC__PWY-6263: superpathway of menaquinol-8 biosynthesis II,0.4
+TAX__s__Bifidobacterium_adolescentis,0.4
+TAX__s__Anaerotruncus_colihominis,0.4
+TAX__s__Acidaminococcus_intestini,0.4
+TAX__s__Bacteroides_cellulosilyticus,0.4
+TAX__s__Bacteroides_faecis_CAG_32,0.4
+TAX__s__Bifidobacterium_pseudocatenulatum,0.4
+TAX__s__Clostridium_sp_CAG_242,0.4
+TAX__s__Bilophila_wadsworthia,0.4
+FUNC__PWY-7312: dTDP-D-&beta;-fucofuranose biosynthesis,0.2
+FUNC__PWY-7315: dTDP-N-acetylthomosamine biosynthesis,0.2
+TAX__s__Intestinimonas_butyriciproducens,0.2
+FUNC__PWY-6859: all-trans-farnesol biosynthesis,0.2
+TAX__s__Paraprevotella_xylaniphila,0.2
+TAX__s__Alistipes_finegoldii,0.2
+TAX__s__Veillonella_sp_T11011_6,0.2
+TAX__s__Haemophilus_sp_HMSC71H05,0.2
+FUNC__CENTFERM-PWY: pyruvate fermentation to butanoate,0.2
+FUNC__GLUCUROCAT-PWY: superpathway of &beta;-D-glucuronide and D-glucuronate degradation,0.2
+FUNC__PWY-5177: glutaryl-CoA degradation,0.2
+FUNC__P163-PWY: L-lysine fermentation to acetate and butanoate,0.2
+FUNC__ORNDEG-PWY: superpathway of ornithine degradation,0.2
+"FUNC__GOLPDLCAT-PWY: superpathway of glycerol degradation to 1,3-propanediol",0.2
+TAX__s__Parabacteroides_goldsteinii,0.2
+TAX__s__Parabacteroides_merdae,0.2
+TAX__s__Butyricimonas_synergistica,0.2
+FUNC__PWY-6969: TCA cycle V (2-oxoglutarate:ferredoxin oxidoreductase),0.2
+FUNC__PWY-6572: chondroitin sulfate degradation I (bacterial),0.2
+"FUNC__PWY-6837: fatty acid beta-oxidation V (unsaturated, odd number, di-isomerase-dependent)",0.2
+TAX__s__Eubacterium_ventriosum,0.2
+TAX__s__Eubacterium_hallii,0.2
+TAX__s__Sellimonas_intestinalis,0.2
+TAX__s__Oscillibacter_sp_57_20,0.2
+TAX__s__Ruminococcus_lactaris,0.2
+TAX__s__Ruminococcaceae_bacterium_D16,0.2
+TAX__s__Dielma_fastidiosa,0.2
+TAX__s__Holdemania_filiformis,0.2
+TAX__s__Veillonella_infantium,0.2
+TAX__s__Phascolarctobacterium_faecium,0.2
+TAX__s__Dorea_longicatena,0.2
+TAX__s__Clostridium_bolteae,0.2
+TAX__s__Clostridium_saccharolyticum,0.2
+TAX__s__Clostridium_citroniae,0.2
+TAX__s__Eisenbergiella_massiliensis,0.2
+TAX__s__Bacteroides_faecis,0.2
+TAX__s__Bacteroides_dorei,0.2
+TAX__s__Bifidobacterium_bifidum,0.2
+FUNC__SALVADEHYPOX-PWY: adenosine nucleotides degradation II,0.0
+TAX__s__Bifidobacterium_longum,0.0
+TAX__s__Collinsella_aerofaciens,0.0
+TAX__s__Collinsella_intestinalis,0.0
+TAX__s__Collinsella_stercoris,0.0
+TAX__s__Eggerthella_lenta,0.0
+TAX__s__Bacteroides_caccae,0.0
+TAX__s__Bacteroides_fragilis,0.0
+FUNC__SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I,0.0
+FUNC__SO4ASSIM-PWY: sulfate reduction I (assimilatory),0.0
+FUNC__SULFATE-CYS-PWY: superpathway of sulfate assimilation and cysteine biosynthesis,0.0
+FUNC__TCA-GLYOX-BYPASS: superpathway of glyoxylate bypass and TCA,0.0
+FUNC__TCA: TCA cycle I (prokaryotic),0.0
+FUNC__PWY4LZ-257: superpathway of fermentation (Chlamydomonas reinhardtii),0.0
+FUNC__PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic),0.0
+FUNC__PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic),0.0
+FUNC__PWY490-3: nitrate reduction VI (assimilatory),0.0
+FUNC__PWY3O-355: stearate biosynthesis III (fungi),0.0
+FUNC__PWY0-862: (5Z)-dodec-5-enoate biosynthesis,0.0
+FUNC__PWY0-845: superpathway of pyridoxal 5'-phosphate biosynthesis and salvage,0.0
+FUNC__PWY0-781: aspartate superpathway,0.0
+FUNC__PWY0-42: 2-methylcitrate cycle I,0.0
+FUNC__PWY0-41: allantoin degradation IV (anaerobic),0.0
+FUNC__PWY0-166: superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis (E. coli),0.0
+FUNC__PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis,0.0
+FUNC__PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing),0.0
+FUNC__PWY0-1533: methylphosphonate degradation I,0.0
+FUNC__PWY0-1479: tRNA processing,0.0
+FUNC__PWY0-1415: superpathway of heme biosynthesis from uroporphyrinogen-III,0.0
+TAX__s__Clostridium_innocuum,0.0
+TAX__s__Ruthenibacterium_lactatiformans,0.0
+TAX__s__Ruminococcus_bromii,0.0
+TAX__s__Ruminococcus_bicirculans,0.0
+TAX__s__Eubacterium_siraeum,0.0
+TAX__s__Clostridium_leptum,0.0
+TAX__s__Gemmiger_formicilis,0.0
+TAX__s__Flavonifractor_plautii,0.0
+TAX__s__Faecalibacterium_prausnitzii,0.0
+TAX__s__Anaeromassilibacillus_sp_An250,0.0
+TAX__s__Agathobaculum_butyriciproducens,0.0
+TAX__s__Intestinibacter_bartlettii,0.0
+TAX__s__Roseburia_inulinivorans,0.0
+TAX__s__Roseburia_intestinalis,0.0
+TAX__s__Roseburia_hominis,0.0
+TAX__s__Eubacterium_rectale,0.0
+TAX__s__Ruminococcus_gnavus,0.0
+TAX__s__Blautia_wexlerae,0.0
+TAX__s__Blautia_sp_CAG_257,0.0
+TAX__s__Anaerotignum_lactatifermentans,0.0
+TAX__s__Anaerostipes_hadrus,0.0
+TAX__s__Eubacterium_sp_CAG_38,0.0
+TAX__s__Eubacterium_ramulus,0.0
+TAX__s__Eubacterium_eligens,0.0
+TAX__s__Veillonella_parvula,0.0
+TAX__s__Veillonella_dispar,0.0
+TAX__s__Veillonella_atypica,0.0
+TAX__s__Dialister_invisus,0.0
+TAX__s__Firmicutes_bacterium_CAG_94,0.0
+TAX__s__Firmicutes_bacterium_CAG_83,0.0
+TAX__s__Erysipelatoclostridium_ramosum,0.0
+TAX__s__Clostridium_spiroforme,0.0
+"FUNC__ARGORNPROST-PWY: arginine, ornithine and proline interconversion",0.0
+FUNC__ARGININE-SYN4-PWY: L-ornithine de novo  biosynthesis,0.0
+"FUNC__ARGDEG-PWY: superpathway of L-arginine, putrescine, and 4-aminobutanoate degradation",0.0
+FUNC__ARG+POLYAMINE-SYN: superpathway of arginine and polyamine biosynthesis,0.0
+FUNC__ANAGLYCOLYSIS-PWY: glycolysis III (from glucose),0.0
+FUNC__ANAEROFRUCAT-PWY: homolactic fermentation,0.0
+FUNC__ALLANTOINDEG-PWY: superpathway of allantoin degradation in yeast,0.0
+FUNC__3-HYDROXYPHENYLACETATE-DEGRADATION-PWY: 4-hydroxyphenylacetate degradation,0.0
+FUNC__1CMET2-PWY: N10-formyl-tetrahydrofolate biosynthesis,0.0
+TAX__s__Haemophilus_parainfluenzae,0.0
+TAX__s__Escherichia_coli,0.0
+TAX__s__Turicimonas_muris,0.0
+TAX__s__Parasutterella_excrementihominis,0.0
+TAX__s__Coprococcus_comes,0.0
+TAX__s__Coprococcus_catus,0.0
+TAX__s__Ruminococcus_torques,0.0
+FUNC__DENOVOPURINE2-PWY: superpathway of purine nucleotides de novo biosynthesis II,0.0
+FUNC__DAPLYSINESYN-PWY: L-lysine biosynthesis I,0.0
+FUNC__COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis,0.0
+FUNC__COLANSYN-PWY: colanic acid building blocks biosynthesis,0.0
+FUNC__COBALSYN-PWY: adenosylcobalamin salvage from cobinamide I,0.0
+FUNC__COA-PWY: coenzyme A biosynthesis I,0.0
+FUNC__COA-PWY-1: coenzyme A biosynthesis II (mammalian),0.0
+FUNC__CITRULBIO-PWY: L-citrulline biosynthesis,0.0
+FUNC__CALVIN-PWY: Calvin-Benson-Bassham cycle,0.0
+FUNC__BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched amino acid biosynthesis,0.0
+FUNC__BIOTIN-BIOSYNTHESIS-PWY: biotin biosynthesis I,0.0
+FUNC__AST-PWY: L-arginine degradation II (AST pathway),0.0
+FUNC__ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis,0.0
+FUNC__ARO-PWY: chorismate biosynthesis I,0.0
+FUNC__ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle),0.0
+FUNC__ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine),0.0
+FUNC__GLUCARGALACTSUPER-PWY: superpathway of D-glucarate and D-galactarate degradation,0.0
+FUNC__GLUCARDEG-PWY: D-glucarate degradation I,0.0
+"FUNC__GLCMANNANAUT-PWY: superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation",0.0
+FUNC__GALACTUROCAT-PWY: D-galacturonate degradation I,0.0
+FUNC__GALACTARDEG-PWY: D-galactarate degradation I,0.0
+FUNC__GALACT-GLUCUROCAT-PWY: superpathway of hexuronide and hexuronate degradation,0.0
+FUNC__FUCCAT-PWY: fucose degradation,0.0
+FUNC__FUC-RHAMCAT-PWY: superpathway of fucose and rhamnose degradation,0.0
+FUNC__FOLSYN-PWY: superpathway of tetrahydrofolate biosynthesis and salvage,0.0
+FUNC__FERMENTATION-PWY: mixed acid fermentation,0.0
+FUNC__FASYN-INITIAL-PWY: superpathway of fatty acid biosynthesis initiation (E. coli),0.0
+FUNC__FASYN-ELONG-PWY: fatty acid elongation -- saturated,0.0
+FUNC__FAO-PWY: fatty acid &beta;-oxidation I,0.0
+FUNC__ENTBACSYN-PWY: enterobactin biosynthesis,0.0
+FUNC__ECASYN-PWY: enterobacterial common antigen biosynthesis,0.0
+FUNC__DTDPRHAMSYN-PWY: dTDP-L-rhamnose biosynthesis I,0.0
+FUNC__HISDEG-PWY: L-histidine degradation I,0.0
+FUNC__HEXITOLDEGSUPER-PWY: superpathway of hexitol degradation (bacteria),0.0
+FUNC__HEMESYN2-PWY: heme biosynthesis II (anaerobic),0.0
+FUNC__HEME-BIOSYNTHESIS-II: heme biosynthesis I (aerobic),0.0
+FUNC__HCAMHPDEG-PWY: 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation to 2-oxopent-4-enoate,0.0
+FUNC__GLYOXYLATE-BYPASS: glyoxylate cycle,0.0
+FUNC__GLYCOLYSIS: glycolysis I (from glucose 6-phosphate),0.0
+"FUNC__GLYCOLYSIS-TCA-GLYOX-BYPASS: superpathway of glycolysis, pyruvate dehydrogenase, TCA, and glyoxylate bypass",0.0
+FUNC__GLYCOLYSIS-E-D: superpathway of glycolysis and Entner-Doudoroff,0.0
+FUNC__GLYCOL-GLYOXDEG-PWY: superpathway of glycol metabolism and degradation,0.0
+FUNC__GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose),0.0
+FUNC__GLYCOCAT-PWY: glycogen degradation I (bacterial),0.0
+FUNC__GLUTORN-PWY: L-ornithine biosynthesis,0.0
+FUNC__GLUDEG-I-PWY: GABA shunt,0.0
+FUNC__GLUCOSE1PMETAB-PWY: glucose and glucose-1-phosphate degradation,0.0
+FUNC__GLUCONEO-PWY: gluconeogenesis I,0.0
+FUNC__NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch),0.0
+FUNC__NONMEVIPP-PWY: methylerythritol phosphate pathway I,0.0
+FUNC__NAGLIPASYN-PWY: lipid IVA biosynthesis,0.0
+FUNC__NAD-BIOSYNTHESIS-II: NAD salvage pathway II,0.0
+FUNC__METSYN-PWY: L-homoserine and L-methionine biosynthesis,0.0
+FUNC__METHGLYUT-PWY: superpathway of methylglyoxal degradation,0.0
+FUNC__METH-ACETATE-PWY: methanogenesis from acetate,0.0
+FUNC__MET-SAM-PWY: superpathway of S-adenosyl-L-methionine biosynthesis,0.0
+FUNC__LPSSYN-PWY: superpathway of lipopolysaccharide biosynthesis,0.0
+FUNC__LACTOSECAT-PWY: lactose and galactose degradation I,0.0
+FUNC__KETOGLUCONMET-PWY: ketogluconate metabolism,0.0
+FUNC__KDO-NAGLIPASYN-PWY: superpathway of (Kdo)2-lipid A biosynthesis,0.0
+FUNC__ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine),0.0
+FUNC__HSERMETANA-PWY: L-methionine biosynthesis III,0.0
+FUNC__HOMOSER-METSYN-PWY: L-methionine biosynthesis I,0.0
+FUNC__HISTSYN-PWY: L-histidine biosynthesis,0.0
+"FUNC__P461-PWY: hexitol fermentation to lactate, formate, ethanol and acetate",0.0
+FUNC__P441-PWY: superpathway of N-acetylneuraminate degradation,0.0
+FUNC__P42-PWY: incomplete reductive TCA cycle,0.0
+"FUNC__P4-PWY: superpathway of L-lysine, L-threonine and L-methionine biosynthesis I",0.0
+FUNC__P23-PWY: reductive TCA cycle I,0.0
+FUNC__P221-PWY: octane oxidation,0.0
+FUNC__P185-PWY: formaldehyde assimilation III (dihydroxyacetone cycle),0.0
+FUNC__P164-PWY: purine nucleobases degradation I (anaerobic),0.0
+FUNC__P162-PWY: L-glutamate degradation V (via hydroxyglutarate),0.0
+FUNC__P161-PWY: acetylene degradation,0.0
+FUNC__P124-PWY: Bifidobacterium shunt,0.0
+FUNC__P122-PWY: heterolactic fermentation,0.0
+FUNC__P108-PWY: pyruvate fermentation to propanoate I,0.0
+FUNC__P105-PWY: TCA cycle IV (2-oxoglutarate decarboxylase),0.0
+FUNC__ORNARGDEG-PWY: superpathway of L-arginine and L-ornithine degradation,0.0
+FUNC__OANTIGEN-PWY: O-antigen building blocks biosynthesis (E. coli),0.0
+FUNC__PWY-2941: L-lysine biosynthesis II,0.0
+FUNC__PWY-2723: trehalose degradation V,0.0
+"FUNC__PWY-241: C4 photosynthetic carbon assimilation cycle, NADP-ME type",0.0
+FUNC__PWY-1861: formaldehyde assimilation II (RuMP Cycle),0.0
+FUNC__PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis I,0.0
+FUNC__PWY-1042: glycolysis IV (plant cytosol),0.0
+"FUNC__PRPP-PWY: superpathway of histidine, purine, and pyrimidine biosynthesis",0.0
+FUNC__PPGPPMET-PWY: ppGpp biosynthesis,0.0
+FUNC__POLYISOPRENSYN-PWY: polyisoprenoid biosynthesis (E. coli),0.0
+FUNC__POLYAMSYN-PWY: superpathway of polyamine biosynthesis I,0.0
+FUNC__POLYAMINSYN3-PWY: superpathway of polyamine biosynthesis II,0.0
+FUNC__PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria),0.0
+FUNC__PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing),0.0
+FUNC__PENTOSE-P-PWY: pentose phosphate pathway,0.0
+FUNC__PANTOSYN-PWY: pantothenate and coenzyme A biosynthesis I,0.0
+FUNC__PANTO-PWY: phosphopantothenate biosynthesis I,0.0
+FUNC__PWY-5103: L-isoleucine biosynthesis III,0.0
+FUNC__PWY-5100: pyruvate fermentation to acetate and lactate II,0.0
+FUNC__PWY-5097: L-lysine biosynthesis VI,0.0
+FUNC__PWY-5083: NAD/NADH phosphorylation and dephosphorylation,0.0
+FUNC__PWY-5030: L-histidine degradation III,0.0
+FUNC__PWY-5022: 4-aminobutanoate degradation V,0.0
+FUNC__PWY-5005: biotin biosynthesis II,0.0
+FUNC__PWY-4984: urea cycle,0.0
+FUNC__PWY-4981: L-proline biosynthesis II (from arginine),0.0
+FUNC__PWY-4702: phytate degradation I,0.0
+FUNC__PWY-4242: pantothenate and coenzyme A biosynthesis III,0.0
+FUNC__PWY-4041: &gamma;-glutamyl cycle,0.0
+FUNC__PWY-3841: folate transformations II,0.0
+FUNC__PWY-3781: aerobic respiration I (cytochrome c),0.0
+FUNC__PWY-3001: superpathway of L-isoleucine biosynthesis I,0.0
+FUNC__PWY-2942: L-lysine biosynthesis III,0.0
+FUNC__PWY-5505: L-glutamate and L-glutamine biosynthesis,0.0
+FUNC__PWY-5484: glycolysis II (from fructose 6-phosphate),0.0
+"FUNC__PWY-5464: superpathway of cytosolic glycolysis (plants), pyruvate dehydrogenase and TCA cycle",0.0
+FUNC__PWY-5384: sucrose degradation IV (sucrose phosphorylase),0.0
+FUNC__PWY-5367: petroselinate biosynthesis,0.0
+FUNC__PWY-5347: superpathway of L-methionine biosynthesis (transsulfuration),0.0
+FUNC__PWY-5345: superpathway of L-methionine biosynthesis (by sulfhydrylation),0.0
+FUNC__PWY-5304: superpathway of sulfur oxidation (Acidianus ambivalens),0.0
+FUNC__PWY-5189: tetrapyrrole biosynthesis II (from glycine),0.0
+FUNC__PWY-5188: tetrapyrrole biosynthesis I (from glutamate),0.0
+FUNC__PWY-5173: superpathway of acetyl-CoA biosynthesis,0.0
+FUNC__PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline),0.0
+"FUNC__PWY-5138: unsaturated, even numbered fatty acid &beta;-oxidation",0.0
+FUNC__PWY-5136: fatty acid &beta;-oxidation II (peroxisome),0.0
+FUNC__PWY-5121: superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP),0.0
+FUNC__PWY-5104: L-isoleucine biosynthesis IV,0.0
+"FUNC__PWY-5837: 1,4-dihydroxy-2-naphthoate biosynthesis I",0.0
+"FUNC__PWY-5791: 1,4-dihydroxy-2-naphthoate biosynthesis II (plants)",0.0
+FUNC__PWY-5747: 2-methylcitrate cycle II,0.0
+FUNC__PWY-5723: Rubisco shunt,0.0
+FUNC__PWY-5705: allantoin degradation to glyoxylate III,0.0
+FUNC__PWY-5695: urate biosynthesis/inosine 5'-phosphate degradation,0.0
+FUNC__PWY-5692: allantoin degradation to glyoxylate II,0.0
+FUNC__PWY-5690: TCA cycle II (plants and fungi),0.0
+FUNC__PWY-5686: UMP biosynthesis,0.0
+FUNC__PWY-5677: succinate fermentation to butanoate,0.0
+FUNC__PWY-5676: acetyl-CoA fermentation to butanoate II,0.0
+FUNC__PWY-5675: nitrate reduction V (assimilatory),0.0
+FUNC__PWY-5667: CDP-diacylglycerol biosynthesis I,0.0
+FUNC__PWY-5659: GDP-mannose biosynthesis,0.0
+FUNC__PWY-5656: mannosylglycerate biosynthesis I,0.0
+FUNC__PWY-561: superpathway of glyoxylate cycle and fatty acid degradation,0.0
+FUNC__PWY-5913: TCA cycle VI (obligate autotrophs),0.0
+FUNC__PWY-5899: superpathway of menaquinol-13 biosynthesis,0.0
+FUNC__PWY-5898: superpathway of menaquinol-12 biosynthesis,0.0
+FUNC__PWY-5897: superpathway of menaquinol-11 biosynthesis,0.0
+FUNC__PWY-5896: superpathway of menaquinol-10 biosynthesis,0.0
+FUNC__PWY-5863: superpathway of phylloquinol biosynthesis,0.0
+FUNC__PWY-5862: superpathway of demethylmenaquinol-9 biosynthesis,0.0
+FUNC__PWY-5861: superpathway of demethylmenaquinol-8 biosynthesis,0.0
+FUNC__PWY-5860: superpathway of demethylmenaquinol-6 biosynthesis I,0.0
+FUNC__PWY-5857: ubiquinol-10 biosynthesis (prokaryotic),0.0
+FUNC__PWY-5856: ubiquinol-9 biosynthesis (prokaryotic),0.0
+FUNC__PWY-5855: ubiquinol-7 biosynthesis (prokaryotic),0.0
+FUNC__PWY-5850: superpathway of menaquinol-6 biosynthesis I,0.0
+FUNC__PWY-5845: superpathway of menaquinol-9 biosynthesis,0.0
+FUNC__PWY-5840: superpathway of menaquinol-7 biosynthesis,0.0
+FUNC__PWY-5838: superpathway of menaquinol-8 biosynthesis I,0.0
+TAX__s__Hungatella_hathewayi,0.0
+TAX__s__Clostridium_sp_CAG_58,0.0
+TAX__s__Clostridium_bolteae_CAG_59,0.0
+TAX__s__Streptococcus_thermophilus,0.0
+TAX__s__Streptococcus_salivarius,0.0
+TAX__s__Streptococcus_parasanguinis,0.0
+TAX__s__Lactobacillus_rogosae,0.0
+TAX__s__Parabacteroides_distasonis,0.0
+TAX__s__Alistipes_shahii,0.0
+FUNC__PWY-6113: superpathway of mycolate biosynthesis,0.0
+FUNC__PWY-5989: stearate biosynthesis II (bacteria and plants),0.0
+FUNC__PWY-5973: cis-vaccenate biosynthesis,0.0
+FUNC__PWY-5971: palmitate biosynthesis II (bacteria and plants),0.0
+FUNC__PWY-5941: glycogen degradation II (eukaryotic),0.0
+FUNC__PWY-5920: superpathway of heme biosynthesis from glycine,0.0
+FUNC__PWY-5918: superpathay of heme biosynthesis from glutamate,0.0
+FUNC__PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis,0.0
+FUNC__PWY-6270: isoprene biosynthesis I,0.0
+FUNC__PWY-622: starch biosynthesis,0.0
+FUNC__PWY-621: sucrose degradation III (sucrose invertase),0.0
+FUNC__PWY-6168: flavin biosynthesis III (fungi),0.0
+FUNC__PWY-6163: chorismate biosynthesis from 3-dehydroquinate,0.0
+FUNC__PWY-6151: S-adenosyl-L-methionine cycle I,0.0
+FUNC__PWY-6147: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I,0.0
+FUNC__PWY-6143: CMP-pseudaminate biosynthesis,0.0
+FUNC__PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II,0.0
+FUNC__PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II,0.0
+FUNC__PWY-6124: inosine-5'-phosphate biosynthesis II,0.0
+FUNC__PWY-6123: inosine-5'-phosphate biosynthesis I,0.0
+FUNC__PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II,0.0
+FUNC__PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I,0.0
+TAX__s__Monoglobus_pectinilyticus,0.0
+FUNC__PWY-6531: mannitol cycle,0.0
+FUNC__PWY-6527: stachyose degradation,0.0
+FUNC__PWY-6519: 8-amino-7-oxononanoate biosynthesis I,0.0
+FUNC__PWY-6507: 4-deoxy-L-threo-hex-4-enopyranuronate degradation,0.0
+FUNC__PWY-6471: peptidoglycan biosynthesis IV (Enterococcus faecium),0.0
+FUNC__PWY-6470: peptidoglycan biosynthesis V (&beta;-lactam resistance),0.0
+FUNC__PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing),0.0
+FUNC__PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing),0.0
+FUNC__PWY-6385: peptidoglycan biosynthesis III (mycobacteria),0.0
+FUNC__PWY-6353: purine nucleotides degradation II (aerobic),0.0
+"FUNC__PWY-6318: L-phenylalanine degradation IV (mammalian, via side chain)",0.0
+FUNC__PWY-6317: galactose degradation I (Leloir pathway),0.0
+FUNC__PWY-6305: putrescine biosynthesis IV,0.0
+FUNC__PWY-6285: superpathway of fatty acids biosynthesis (E. coli),0.0
+FUNC__PWY-6284: superpathway of unsaturated fatty acids biosynthesis (E. coli),0.0
+FUNC__PWY-6282: palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate),0.0
+FUNC__PWY-6708: ubiquinol-8 biosynthesis (prokaryotic),0.0
+FUNC__PWY-6703: preQ0 biosynthesis,0.0
+FUNC__PWY-6700: queuosine biosynthesis,0.0
+FUNC__PWY-6690: cinnamate and 3-hydroxycinnamate degradation to 2-oxopent-4-enoate,0.0
+FUNC__PWY-6630: superpathway of L-tyrosine biosynthesis,0.0
+FUNC__PWY-6629: superpathway of L-tryptophan biosynthesis,0.0
+FUNC__PWY-6628: superpathway of L-phenylalanine biosynthesis,0.0
+FUNC__PWY-6612: superpathway of tetrahydrofolate biosynthesis,0.0
+FUNC__PWY-6609: adenine and adenosine salvage III,0.0
+FUNC__PWY-6608: guanosine nucleotides degradation III,0.0
+FUNC__PWY-6606: guanosine nucleotides degradation II,0.0
+FUNC__PWY-6595: superpathway of guanosine nucleotides degradation (plants),0.0
+FUNC__PWY-6590: superpathway of Clostridium acetobutylicum acidogenic fermentation,0.0
+FUNC__PWY-6588: pyruvate fermentation to acetone,0.0
+FUNC__PWY-6549: L-glutamine biosynthesis III,0.0
+FUNC__PWY-6545: pyrimidine deoxyribonucleotides de novo biosynthesis III,0.0
+FUNC__PWY-7046: 4-coumarate degradation (anaerobic),0.0
+"FUNC__PWY-7013: L-1,2-propanediol degradation",0.0
+FUNC__PWY-7003: glycerol degradation to butanol,0.0
+"FUNC__PWY-6953: dTDP-3-acetamido-3,6-dideoxy-&alpha;-D-galactose biosynthesis",0.0
+FUNC__PWY-6936: seleno-amino acid biosynthesis,0.0
+FUNC__PWY-6901: superpathway of glucose and xylose degradation,0.0
+FUNC__PWY-6897: thiamin salvage II,0.0
+FUNC__PWY-6895: superpathway of thiamin diphosphate biosynthesis II,0.0
+FUNC__PWY-6892: thiazole biosynthesis I (E. coli),0.0
+FUNC__PWY-6891: thiazole biosynthesis II (Bacillus),0.0
+FUNC__PWY-6876: isopropanol biosynthesis,0.0
+FUNC__PWY-6823: molybdenum cofactor biosynthesis,0.0
+FUNC__PWY-6803: phosphatidylcholine acyl editing,0.0
+FUNC__PWY-6749: CMP-legionaminate biosynthesis I,0.0
+FUNC__PWY-6737: starch degradation V,0.0
+FUNC__PWY-6731: starch degradation III,0.0
+FUNC__PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II,0.0
+FUNC__PWY-7219: adenosine ribonucleotides de novo biosynthesis,0.0
+FUNC__PWY-7211: superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis,0.0
+FUNC__PWY-7209: superpathway of pyrimidine ribonucleosides degradation,0.0
+FUNC__PWY-7208: superpathway of pyrimidine nucleobases salvage,0.0
+FUNC__PWY-7204: pyridoxal 5'-phosphate salvage II (plants),0.0
+FUNC__PWY-7199: pyrimidine deoxyribonucleosides salvage,0.0
+FUNC__PWY-7198: pyrimidine deoxyribonucleotides de novo biosynthesis IV,0.0
+FUNC__PWY-7197: pyrimidine deoxyribonucleotide phosphorylation,0.0
+FUNC__PWY-7196: superpathway of pyrimidine ribonucleosides salvage,0.0
+FUNC__PWY-7187: pyrimidine deoxyribonucleotides de novo biosynthesis II,0.0
+FUNC__PWY-7184: pyrimidine deoxyribonucleotides de novo biosynthesis I,0.0
+"FUNC__PWY-7117: C4 photosynthetic carbon assimilation cycle, PEPCK type",0.0
+"FUNC__PWY-7115: C4 photosynthetic carbon assimilation cycle, NAD-ME type",0.0
+FUNC__PWY-7111: pyruvate fermentation to isobutanol (engineered),0.0
+FUNC__PWY-7094: fatty acid salvage,0.0
+TAX__s__Barnesiella_intestinihominis,0.0
+TAX__s__Bacteroides_vulgatus,0.0
+TAX__s__Bacteroides_uniformis,0.0
+TAX__s__Bacteroides_thetaiotaomicron,0.0
+TAX__s__Bacteroides_stercoris,0.0
+TAX__s__Bacteroides_ovatus,0.0
+FUNC__PWY-7269: NAD/NADP-NADH/NADPH mitochondrial interconversion (yeast),0.0
+FUNC__PWY-7254: TCA cycle VII (acetate-producers),0.0
+"FUNC__PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II",0.0
+FUNC__PWY-7242: D-fructuronate degradation,0.0
+"FUNC__PWY-7237: myo-, chiro- and scillo-inositol degradation",0.0
+FUNC__PWY-7234: inosine-5'-phosphate biosynthesis III,0.0
+FUNC__PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I,0.0
+FUNC__PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I,0.0
+FUNC__PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II,0.0
+FUNC__PWY-7221: guanosine ribonucleotides de novo biosynthesis,0.0
+FUNC__PWY-7446: sulfoglycolysis,0.0
+FUNC__PWY-7400: L-arginine biosynthesis IV (archaebacteria),0.0
+FUNC__PWY-7392: taxadiene biosynthesis (engineered),0.0
+"FUNC__PWY-7388: octanoyl-[acyl-carrier protein] biosynthesis (mitochondria, yeast)",0.0
+"FUNC__PWY-7385: 1,3-propanediol biosynthesis (engineered)",0.0
+"FUNC__PWY-7383: anaerobic energy metabolism (invertebrates, cytosol)",0.0
+"FUNC__PWY-7371: 1,4-dihydroxy-6-naphthoate biosynthesis II",0.0
+FUNC__PWY-7357: thiamin formation from pyrithiamine and oxythiamine (yeast),0.0
+FUNC__PWY-7332: superpathway of UDP-N-acetylglucosamine-derived O-antigen building blocks biosynthesis,0.0
+FUNC__PWY-7328: superpathway of UDP-glucose-derived O-antigen building blocks biosynthesis,0.0
+FUNC__PWY-7323: superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis,0.0
+FUNC__PWY-7316: dTDP-N-acetylviosamine biosynthesis,0.0
+"FUNC__PWY-7288: fatty acid &beta;-oxidation (peroxisome, yeast)",0.0
+FUNC__PWY-7282: 4-amino-2-methyl-5-phosphomethylpyrimidine biosynthesis (yeast),0.0
+TAX__s__Prevotella_copri,0.0
+TAX__s__Butyricimonas_virosa,0.0
+FUNC__PWY0-1338: polymyxin resistance,0.0
+FUNC__PWY0-1319: CDP-diacylglycerol biosynthesis II,0.0
+FUNC__PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation,0.0
+FUNC__PWY0-1297: superpathway of purine deoxyribonucleosides degradation,0.0
+FUNC__PWY0-1296: purine ribonucleosides degradation,0.0
+FUNC__PWY0-1277: 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation,0.0
+FUNC__PWY0-1261: anhydromuropeptides recycling,0.0
+FUNC__PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis,0.0
+FUNC__PWY0-1061: superpathway of L-alanine biosynthesis,0.0
+FUNC__PWY-841: superpathway of purine nucleotides de novo biosynthesis I,0.0
+FUNC__PWY-821: superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae),0.0
+FUNC__PWY-7664: oleate biosynthesis IV (anaerobic),0.0
+FUNC__PWY-7663: gondoate biosynthesis (anaerobic),0.0
+FUNC__PWY-7560: methylerythritol phosphate pathway II,0.0
+FUNC__PWY-7539: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis III (Chlamydia),0.0
+FUNC__PWY-7456: mannan degradation,0.0
+FUNC__TEICHOICACID-PWY: teichoic acid (poly-glycerol) biosynthesis,0.0
+FUNC__RUMP-PWY: formaldehyde oxidation I,0.0
+FUNC__RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants),0.0
+FUNC__RHAMCAT-PWY: L-rhamnose degradation I,0.0
+FUNC__REDCITCYC: TCA cycle VIII (helicobacter),0.0
+FUNC__PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I,0.0
+FUNC__PYRIDNUCSYN-PWY: NAD biosynthesis I (from aspartate),0.0
+FUNC__PYRIDNUCSAL-PWY: NAD salvage pathway I,0.0
+FUNC__PWYG-321: mycolate biosynthesis,0.0
+FUNC__PWY66-422: D-galactose degradation V (Leloir pathway),0.0
+FUNC__PWY66-409: superpathway of purine nucleotide salvage,0.0
+FUNC__PWY66-400: glycolysis VI (metazoan),0.0
+FUNC__PWY66-399: gluconeogenesis III,0.0
+FUNC__PWY66-398: TCA cycle III (animals),0.0
+FUNC__PWY66-391: fatty acid &beta;-oxidation VI (peroxisome),0.0
+FUNC__PWY66-389: phytol degradation,0.0
+TAX__s__Lachnospira_pectinoschiza,0.0
+TAX__s__Clostridium_symbiosum,0.0
+TAX__s__Clostridium_lavalense,0.0
+TAX__s__Clostridium_asparagiforme,0.0
+TAX__s__Clostridium_aldenense,0.0
+TAX__s__Eisenbergiella_tayi,0.0
+FUNC__VALSYN-PWY: L-valine biosynthesis,0.0
+FUNC__URDEGR-PWY: superpathway of allantoin degradation in plants,0.0
+FUNC__UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I,0.0
+FUNC__UBISYN-PWY: superpathway of ubiquinol-8 biosynthesis (prokaryotic),0.0
+FUNC__TRPSYN-PWY: L-tryptophan biosynthesis,0.0
+FUNC__TRNA-CHARGING-PWY: tRNA charging,0.0
+FUNC__THRESYN-PWY: superpathway of L-threonine biosynthesis,0.0
+FUNC__THREOCAT-PWY: superpathway of L-threonine metabolism,0.0
+FUNC__THISYNARA-PWY: superpathway of thiamin diphosphate biosynthesis III (eukaryotes),0.0
+FUNC__THISYN-PWY: superpathway of thiamin diphosphate biosynthesis I,0.0
