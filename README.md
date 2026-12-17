@@ -12,7 +12,7 @@ A reproducible computational pipeline for evaluating gut metagenomic signatures 
 
 ## Repository Structure
 
-- `IBD_workflow.ipynb`: End-to-end analysis notebook covering data alignment, ecological diversity, multi-task modeling, sensitivity/stability analyses, and figure/table generation.
+- `IBD_pipeline.ipynb`: End-to-end analysis notebook covering data alignment, ecological diversity, multi-task modeling, sensitivity/stability analyses, and figure/table generation.
 - `IBD_PRJNA398089_Manuscript.docx`: Manuscript file (*Subject-Aware Multi-Task Machine Learning and Sensitivity Analysis of Gut Metagenomes in Inflammatory Bowel Disease (PRJNA398089)*).
 
 ## Data Availability
