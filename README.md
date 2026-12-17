@@ -18,3 +18,7 @@ A reproducible computational pipeline for evaluating gut metagenomic signatures 
 ## Data Availability
 
 Raw sequencing and sample metadata are publicly available under **NCBI BioProject PRJNA398089** (HMP2). Large raw/intermediate sequencing files, profile matrices, and generated result artifacts are excluded via `.gitignore`; place local input files in your configured data directory before running `IBD_workflow.ipynb`.
+
+## License
+
+The workflow code and documentation in this repository are released under the **MIT License** (see the `LICENSE` file for full terms). Raw sequencing reads and sample metadata are governed by their respective terms under **NCBI BioProject PRJNA398089** (HMP2).
