@@ -1,24 +1,53 @@
-[README.md](https://github.com/user-attachments/files/36491324/README.md)
-# Subject-Aware Multi-Task Machine Learning and Sensitivity Analysis of Gut Metagenomes in Inflammatory Bowel Disease (PRJNA398089)
+# Subject-Aware Multi-Task Machine Learning and One Health Analysis of IBD Metagenomes (PRJNA398089)
 
-A reproducible computational pipeline for evaluating gut metagenomic signatures in inflammatory bowel disease (**IBD**), including Crohn's disease (**CD**) and ulcerative colitis (**UC**), using **BioProject PRJNA398089** (`1,338` aligned metagenomic samples across `106` unique subjects: `598 CD`, `375 UC`, `365 Healthy`).
+A staged, reproducible analysis pipeline for comparing stool metagenomes across **Crohn's disease (CD)**, **ulcerative colitis (UC)**, and **Healthy** controls from **PRJNA398089 (HMP2 / IBDMDB)**[cite: 19]. The workflow integrates subject-aware machine learning, subject-level differential testing, short-chain fatty acid (SCFA) pathway profiling, **BugSigDB** concordance, **CARD / RGI** antimicrobial resistance layers, literature benchmarking, and optional **AutoDock Vina (7KBG)** docking summaries[cite: 19].
 
-## Key Features
+## Repository Layout
 
-- **Cohort & Sensitivity Stratification:** Evaluates `QC1_AllReads` and the sequencing-depth sensitivity cohort (`QC1_Min1MReads`, $\ge 10^6$ reads).
-- **Compositional & Multi-View Preprocessing:** Applies prevalence filtering and centered log-ratio (`CLR`) transformation across taxonomic (`TAX__`) and functional pathway (`FUNC__`) profiles, alongside targeted short-chain fatty acid (`SCFA`) pathway analysis.
-- **Subject-Aware Cross-Validation:** Uses 5-fold `StratifiedGroupKFold` grouped by `host_subject_id` to prevent longitudinal subject leakage across `IBD_vs_Healthy`, `CD_vs_Healthy`, and `CD_vs_UC`, benchmarking Logistic Regression (`logreg_l2`), Random Forest (`rf`), and HistGradientBoosting (`hgb`) with and without covariates (age, sex, $\log_{10}$ read depth).
-- **Statistical Testing, Stability & External Concordance:** Computes Benjamini–Hochberg FDR-adjusted Mann–Whitney U tests ($q < 0.05$), fold-level L1 feature stability (`stability_ratio`), and cross-study signature comparison against **BugSigDB**.
+* `IBD_pipeline.ipynb` (or `IBD_workflow.ipynb` if renamed on upload): main staged Jupyter/Colab notebook (Stages 0–13)[cite: 19, 20]
+* `Results/`: exported tables, summaries, and JSON artifacts written from `results/`[cite: 19, 20]
+* `Figuers/` (legacy folder name in GitHub; note lowercase `figures/` in notebook defaults): manuscript figures (300-dpi PNGs)[cite: 19, 20]
+* `summary/rgi_verification_summary.tsv` *(optional)*: local control-only CARD/RGI verification summary[cite: 19]
+* `results.csv` *(optional)*: AutoDock Vina `7KBG` docking summary[cite: 19]
+* `card_rgi_bwt/` *(optional)*: per-run `<Run>.gene_mapping_data.txt` files from `rgi bwt`[cite: 19]
+* `LICENSE` & `README.md`[cite: 20]
 
-## Repository Structure
+## Required Input Files (Not Committed)
 
-- `IBD_pipeline.ipynb`: End-to-end analysis notebook covering data alignment, ecological diversity, multi-task modeling, sensitivity/stability analyses, and figure/table generation.
-- `IBD_PRJNA398089_Manuscript.docx`: Manuscript file (*Subject-Aware Multi-Task Machine Learning and Sensitivity Analysis of Gut Metagenomes in Inflammatory Bowel Disease (PRJNA398089)*).
+Place these dataset files alongside the notebook when running on real data (`CFG["DEMO"] = False`)[cite: 19]:
 
-## Data Availability
+* `SraRunTable.csv`
+* `taxonomic_profiles_3.tsv` (or `.tsv.gz`, auto-decompressed in Stage 0)
+* `pathabundances_3.tsv` (or `.tsv.gz`, auto-decompressed in Stage 0)
+* `bugsigdb_full_dump.csv` *(optional; downloaded in Stage 8 if absent)*
 
-Raw sequencing and sample metadata are publicly available under **NCBI BioProject PRJNA398089** (HMP2). Large raw/intermediate sequencing files, profile matrices, and generated result artifacts are excluded via `.gitignore`; place local input files in your configured data directory before running `IBD_pipeline.ipynb`.
+## Pipeline Stages
 
-## License
+| Stage | Module / Function | Purpose |
+|---|---|---|
+| 0–1 | Setup & `CFG` | Install dependencies, unpack `.gz` tables, centralize paths and thresholds |
+| 2 | Metadata | Harmonize labels (`CD`, `UC`, `Healthy`), subjects, covariates, and token-based SRA ID mapping |
+| 3 | Profiles & CLR | Species-level MetaPhlAn (`s__`) and HUMAnN pathway loading, prevalence filtering, CLR transform |
+| 4 | Differential Testing | Mann-Whitney + BH FDR at both sample-level and subject-level (`*_subjectlevel.csv`) |
+| 5 | Machine Learning | `StratifiedGroupKFold` (grouped by `subject`) with prior baseline, LogReg-L2, RF, and HGB |
+| 6 | Feature Stability | L1 stability selection (`threshold=1e-8`) for `CD_vs_UC` |
+| 7 | SCFA View | Regex selection of butyrate/propionate pathways (requires manual review, e.g., `ARGDEG-PWY`) |
+| 8 | BugSigDB | Host-stratified (human/animal) IBD signature extraction and genus-level concordance |
+| 9 | CARD, Benchmark & Docking | Optional cohort `rgi bwt`, local RGI verification, Zhang et al. (2024) benchmark, and `7KBG` docking export |
+| 10–13 | Demo, Stages, Figures & Run | Synthetic smoke test (`DEMO=True`; never report), `run_pipeline()`, and figure generation |
 
-The workflow code and documentation in this repository are released under the **MIT License** (see the `LICENSE` file for full terms). Raw sequencing reads and sample metadata are governed by their respective terms under **NCBI BioProject PRJNA398089** (HMP2).
+## Scope Boundaries for Stage 9 (Avoid Conflating Layers)
+
+Stage 9 explicitly separates three evidence layers[cite: 19]:
+
+1. **Cohort-wide resistome (`card_rgi_bwt/`)**: optional; runs `load_card_matrix()`, `scfa_vs_resistome()`, and CLR differential testing only when `<Run>.gene_mapping_data.txt` files are present[cite: 19].
+2. **Local RGI / CARD verification (`summary/rgi_verification_summary.tsv`)**: control-only readiness check (smoke test, wild-type negative control, and in-silico positive control); exported to `results/rgi_verification_summary_export.csv`[cite: 19].
+3. **Literature benchmark (`ZHANG_2024_BENCHMARK`)**: external reference from Zhang et al. (2024), *Front. Microbiol.* 15:1382332 (`doi:10.3389/fmicb.2024.1382332`) covering 90 longitudinal samples from 30 antibiotic-treated IBD patients (1,147 CARD ARGs, 28 drug classes, 12 resistance mechanisms, and reported HGT counts: `vanH: 13`, `Hpin_gyrA_FLO: 10`, `cmeA: 8`, `Mtub_murA_FOF: 8`); exported to `results/zhang2024_benchmark.json` without re-executing raw reads[cite: 19].
+4. **Molecular docking (`results.csv`)**: optional AutoDock Vina `7KBG` summary; exported to `results/docking_7kbg_summary.csv` with `loaded_from_file` if present or `placeholder_not_executed` otherwise[cite: 19].
+
+## Quick Start
+
+1. Open `IBD_pipeline.ipynb` in Jupyter or Google Colab[cite: 19, 20].
+2. Confirm `CFG["DEMO"] = False` for real analysis (`DEMO = True` is strictly for code smoke tests)[cite: 19].
+3. Run Stage 13 (`run_pipeline(CFG)` and `make_figures(R, CFG)`)[cite: 19].
+4. Sync generated tables from `results/` into `Results/` (and figures as needed) before updating manuscript claims[cite: 19, 20].
