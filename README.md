@@ -38,7 +38,7 @@ Place these dataset files alongside the notebook when running on real data (`CFG
 
 ## Scope Boundaries for Stage 9 (Avoid Conflating Layers)
 
-Stage 9 explicitly separates three evidence layers:
+Stage 9 explicitly separates four evidence layers:
 
 1. **Cohort-wide resistome (`card_rgi_bwt/`)**: optional; runs `load_card_matrix()`, `scfa_vs_resistome()`, and CLR differential testing only when `<Run>.gene_mapping_data.txt` files are present.
 2. **Local RGI / CARD verification (`summary/rgi_verification_summary.tsv`)**: control-only readiness check (smoke test, wild-type negative control, and in-silico positive control); exported to `results/rgi_verification_summary_export.csv`.
@@ -51,3 +51,7 @@ Stage 9 explicitly separates three evidence layers:
 2. Confirm `CFG["DEMO"] = False` for real analysis (`DEMO = True` is strictly for code smoke tests).
 3. Run Stage 13 (`run_pipeline(CFG)` and `make_figures(R, CFG)`).
 4. Sync generated tables from `results/` into `Results/` (and figures as needed) before updating manuscript claims.
+
+## License
+
+This project is licensed under the MIT License — see the `LICENSE` file for details.
