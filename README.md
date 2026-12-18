@@ -4,7 +4,7 @@ A staged, reproducible analysis pipeline for comparing stool metagenomes across 
 
 ## Repository Layout
 
-- `IBD_pipeline.ipynb` (or `IBD_workflow.ipynb` if renamed on upload): main staged Jupyter/Colab notebook (Stages 0–13)
+- `IBD_pipeline.ipynb`: main staged Jupyter/Colab notebook (Stages 0–13)
 - `Results/`: exported tables, summaries, and JSON artifacts written from `results/`
 - `Figuers/` (legacy folder name in GitHub; note lowercase `figures/` in notebook defaults): manuscript figures (300-dpi PNGs)
 - `summary/rgi_verification_summary.tsv` *(optional)*: local control-only CARD/RGI verification summary
