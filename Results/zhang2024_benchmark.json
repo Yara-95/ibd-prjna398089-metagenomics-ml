@@ -1,0 +1,15 @@
+{
+  "citation": "Zhang Y, Xue G, Wang F, Zhang J, Xu L and Yu C (2024). Front. Microbiol. 15:1382332. doi:10.3389/fmicb.2024.1382332",
+  "bioproject": "PRJNA398089 (IBDMDB/HMP2)",
+  "cohort_subset": "90 longitudinal fecal samples from 30 antibiotic-treated IBD patients (pre, during, post)",
+  "card_args_total": 1147,
+  "drug_classes": 28,
+  "resistance_mechanisms": 12,
+  "hgt_patient_counts": {
+    "vanH": 13,
+    "Hpin_gyrA_FLO": 10,
+    "cmeA": 8,
+    "Mtub_murA_FOF": 8
+  },
+  "scope_note": "External literature benchmark; NOT re-executed on raw PRJNA398089 reads in this run."
+}

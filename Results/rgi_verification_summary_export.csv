@@ -1,0 +1,4 @@
+Sample,Role,Total_Lines,Hits,Best_Hit_ARO,Model_type
+protein_fasta_protein_homolog_model.fasta,CARD_smoke_test,6060,6059,Mixed_CARD_homologs,protein homolog model
+gyrA_salty.fasta,Wild-type_negative_control,1,0,None,None
+gyrA_salty_S83F_D87G.fasta,In_silico_positive_control,2,1,Salmonella isangi gyrA conferring resistance to fluoroquinolones,protein variant model

@@ -1,0 +1,10 @@
+feature,delta_clr_mean,p,q
+P108-PWY: pyruvate fermentation to propanoate I,-1.6987845864507212,0.007604556706238089,0.2628178636329849
+CENTFERM-PWY: pyruvate fermentation to butanoate,-1.3404395651858079,0.18748728231950185,0.6754646609232533
+PWY-5677: succinate fermentation to butanoate,0.8540396021067629,0.2474745357401934,0.6928503816255684
+PWY0-1277: 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation,0.9726865867687611,0.5544516072767671,0.7693553310274521
+PWY-5676: acetyl-CoA fermentation to butanoate II,-0.3320823531743873,0.6515659741373359,0.8213402068350923
+P163-PWY: L-lysine fermentation to acetate and butanoate,0.6322893003817196,0.6728672047532793,0.8306429631092207
+"ARGDEG-PWY: superpathway of L-arginine, putrescine, and 4-aminobutanoate degradation",0.8299386653813521,0.6728672047532793,0.8306429631092207
+HCAMHPDEG-PWY: 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation to 2-oxopent-4-enoate,0.7995593987021774,0.7774058243111776,0.8948915919723522
+PWY-5022: 4-aminobutanoate degradation V,-0.05634722146245719,0.8514695519664169,0.9153936925044361

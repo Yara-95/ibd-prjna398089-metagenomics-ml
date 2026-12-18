@@ -1,0 +1,7 @@
+pdb_id,resolution_A,chain,ligand,best_affinity_kcal_mol,center_xyz,size_xyz,seed,source_status
+7KBG,1.26,A,WBA_native,-8.639,"72.69,33.07,1.54","27.7,22.4,22.2",42,loaded_from_file
+7KBG,1.26,A,vorinostat,-7.149,"72.69,33.07,1.54","27.7,22.4,22.2",42,loaded_from_file
+7KBG,1.26,A,l_lactic_acid,-4.688,"72.69,33.07,1.54","27.7,22.4,22.2",42,loaded_from_file
+7KBG,1.26,A,butyric_acid,-4.275,"72.69,33.07,1.54","27.7,22.4,22.2",42,loaded_from_file
+7KBG,1.26,A,propionic_acid,-4.002,"72.69,33.07,1.54","27.7,22.4,22.2",42,loaded_from_file
+7KBG,1.26,A,acetic_acid,-3.613,"72.69,33.07,1.54","27.7,22.4,22.2",42,loaded_from_file
